@@ -72,12 +72,3 @@ RAG
 Weather APIs
 ```
 
-## Author
-
-Gudipatoju Nitesh
-
-Portfolio:
-https://nithu0035.github.io/Portfolio-Website
-
-LinkedIn:
-https://linkedin.com/in/nitesh-gudipatoju
